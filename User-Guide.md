@@ -28,14 +28,10 @@ By replacing
 with
 ```
         <priceCalculatorSettings>
-            <priceCalculatorClass>PriceCalculatorBisection</priceCalculatorClass>
-            <epsilon>0.1</epsilon>
+            <epsilon>0.01</epsilon>
 	    <maxIterations>10000</maxIterations>
-            <adaptive>true</adaptive>
-            <deviationLow>0.001</deviationLow>
-            <deviationHigh>1000</deviationHigh>
-            <theta>2</theta>
-            <marketDepth>0.2</marketDepth>
+	    <lowerBound>0.000001</lowerBound>
+	    <upperBound>20000</upperBound>
         </priceCalculatorSettings>
 ```
 we create our new market model. The same can be done with all building blocks. A detailed description of all possible implementations can be found in the tutorial [Create an Input File](https://github.com/SABCEMM/SABCEMM/wiki/Create-an-Input-File)
