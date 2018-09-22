@@ -1,4 +1,4 @@
-SABCEMM is not tested/developed/run on a Mac or a Windows computer, since the original developer group is using a variety of linux based computers. This guide will give some tipps, however it is not a full tutorial. In case of any problems please open an [issue](https://github.com/SABCEMM/SABCEMM/issues) so that we may help you.
+SABCEMM is not tested/developed/run on a Mac or a Windows computer, since the original developer group is using a variety of linux based computers. This guide will give some tips, however it is not a full tutorial. In case of any problems please open an [issue](https://github.com/SABCEMM/SABCEMM/issues) so that we may help you.
 
 # Working on a Mac
 
