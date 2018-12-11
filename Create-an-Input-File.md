@@ -60,7 +60,7 @@ Some settings are logically dependent and therefore encapsulated in higher XML-e
 
 The following elements must be specified in an enclosing `<case>`-element.
 
-* [agents](../agents)
+* [agents](./agents)
 * [RNGSettings](../RNGSettings)
 * [excessDemandCalculatorSettings](../excessDemandCalculatorSettings)
 * [priceCalculatorSettings](../priceCalculatorSettings)
